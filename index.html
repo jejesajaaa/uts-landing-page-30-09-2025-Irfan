@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio UTS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="navbar">
+        <h1>Portfolio</h1>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#blogs">Blogs</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </div>
+
+    <section class="about" id="about">
+        <img src="assets/img/saya.jpeg" alt="Profile Picture" class="profile-pic">
+        <h2>Hallo! I'm IRFAN NURIANI</h2>
+        <p>
+            UTS PERTAMA SAYA<br>
+            Landing Page Sederhana<br>
+            Menggunakan HTML dan CSS<br>
+        </p>
+    </section>
+
+    <section class="blogs" id="blogs">
+        <h2>Blogs</h2>
+        <div class="blog-images">
+            <img src="assets/img/gambar1.jpg" alt="Keyboard 1">
+            <img src="assets/img/gambar2.webp" alt="Keyboard 2">
+            <img src="assets/img/gambar3.webp" alt="Keyboard 3">
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Need Help? Just Call Me!</h2>
+        <form action="#" method="post">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+</body>
+
+</html>

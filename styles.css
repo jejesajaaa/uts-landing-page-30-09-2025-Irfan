@@ -1,0 +1,318 @@
+/* Font Setup */
+h1,
+h2,
+h3 {
+    font-family: 'Montserrat', sans-serif;
+}
+
+body,
+p,
+a,
+label,
+input,
+textarea {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Reusable Title */
+.section-title {
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 20px;
+    color: #222;
+    text-align: center;
+}
+
+/* Navbar */
+.navbar {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #222;
+    font-weight: 500;
+}
+
+.line {
+    border-bottom: 1px solid #888;
+    width: 70%;
+    margin: 0 auto;
+}
+
+/* About Section */
+.about {
+    margin-top: 60px;
+    text-align: center;
+    padding: 20px;
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #444;
+}
+
+.about p {
+    font-size: 16px;
+    max-width: 600px;
+    margin: 10px auto;
+    line-height: 1.6;
+    color: #444;
+}
+
+/* Blogs */
+.blogs {
+    margin-top: 60px;
+    text-align: center;
+}
+
+.blog-images {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 0 20px;
+}
+
+.blog-images img {
+    width: 250px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Contact */
+.contact {
+    margin-top: 60px;
+    padding: 20px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.contact form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact label {
+    margin-bottom: 8px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.contact input,
+.contact textarea {
+    margin-bottom: 20px;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    resize: none;
+}
+
+/* Font Family Setup */
+h1,
+h2,
+h3 {
+    font-family: 'Montserrat', sans-serif;
+}
+
+body,
+p,
+a,
+label,
+input,
+textarea {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Navbar */
+.navbar {
+    text-align: center;
+    margin-top: 40px;
+    padding-bottom: 15px;
+    position: relative;
+}
+
+.navbar h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 12px;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #222;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #555;
+}
+
+.navbar::after {
+    content: "";
+    display: block;
+    width: 70%;
+    margin: 0 auto;
+    border-bottom: 1px solid #888;
+}
+
+/* About Section */
+.about {
+    margin-top: 60px;
+    text-align: center;
+    padding: 20px;
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #444;
+}
+
+.about h2 {
+    font-size: 28px;
+    margin-top: 20px;
+    font-weight: 600;
+    color: #222;
+
+}
+
+.about p {
+    font-size: 16px;
+    max-width: 600px;
+    margin: 10px auto;
+    line-height: 1.6;
+    color: #444;
+}
+
+/* Blogs Section */
+.blogs {
+    margin-top: 60px;
+    text-align: center;
+}
+
+.blogs h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.blog-images {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 0 20px;
+}
+
+.blog-images img {
+    width: 250px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Contact Section */
+.contact {
+    margin-top: 60px;
+    padding: 20px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+}
+
+.contact h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 24px;
+}
+
+.contact form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact label {
+    margin-bottom: 8px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.contact input,
+.contact textarea {
+    margin-bottom: 20px;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    resize: none;
+}
+
+.contact button {
+    background-color: #1a1a1a;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.contact button:hover {
+    background-color: #333;
+}
+
+.contact button {
+    background-color: #1a1a1a;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.contact button:hover {
+    background-color: #333;
+}
